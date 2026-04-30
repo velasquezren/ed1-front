@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:5000/api/conjuntos/operaciones";
+const API_URL = "https://ed1-jy89.onrender.com/api/conjuntos/operaciones";
 
 const setAInput = document.getElementById("setA");
 const setBInput = document.getElementById("setB");
