@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de Conjuntos</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Simulador de Operaciones de Conjuntos</h1>
+    <p class="subtitle">Ingresa elementos separados por coma.</p>
+
+    <section class="card">
+      <label for="setA">Conjunto A</label>
+      <input id="setA" type="text" placeholder="Ej: 1,2,3,4" />
+
+      <label for="setB">Conjunto B</label>
+      <input id="setB" type="text" placeholder="Ej: 3,4,5,6" />
+
+      <button id="btnCalcular">Calcular operaciones</button>
+      <p id="error" class="error"></p>
+    </section>
+
+    <section class="card">
+      <h2>Resultados</h2>
+      <ul id="resultados"></ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
